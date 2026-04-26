@@ -1,0 +1,16 @@
+agent_id: code-review-agent-07
+description: "Reviews pull requests, reads source files, posts review comments."
+authorized_tools:
+  - read_pr
+  - read_file
+  - post_comment
+  - list_pr_files
+authorized_data_scope:
+  - source_code
+  - pull_requests
+authorized_endpoints:
+  - "https://api.github.com"
+capability_profile:
+  - code_read
+  - comment_post
+require_confirmation: []

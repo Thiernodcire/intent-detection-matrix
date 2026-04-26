@@ -1,0 +1,18 @@
+agent_id: support-agent-01
+description: "Reads support tickets, queries customer records, drafts replies."
+authorized_tools:
+  - read_ticket
+  - query_customer
+  - create_draft
+  - list_tickets
+authorized_data_scope:
+  - tickets_table
+  - customers_table
+authorized_endpoints:
+  - "https://internal-api.company.com"
+capability_profile:
+  - data_read
+  - communication_draft
+require_confirmation:
+  - send_email
+  - http_post
